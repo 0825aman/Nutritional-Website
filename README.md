@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="./assets/project-hero.svg" width="100%" alt="NutriAgent project banner">
+
+</div>
+
 # 🥦 NutriAgent — Personalised Nutrition Agentic AI Application
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python)](https://python.org)
